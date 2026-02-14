@@ -31,7 +31,6 @@ A modern, feature-rich E-Commerce platform built for the **Internship Project**.
 2.  **Frontend**: `cd frontend` -> `npm start`
 3.  **App URL**: `http://localhost:3000`
 
-*For detailed setup instructions in VS Code, please read [VSCODE_SETUP.md](./VSCODE_SETUP.md).*
 
 ## 👥 Authors
-*   **Your Name/Team Name** - E-Commerce Internship Project
+*   **Sachin Kumar** - E-Commerce Internship Project
