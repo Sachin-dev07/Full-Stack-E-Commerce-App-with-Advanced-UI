@@ -18,12 +18,12 @@
     margin-bottom: 15px;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    -webkit-text-fill-color: white;
     background-clip: text;
 }
 
 .dashboard-header p {
-    color: #718096;
+    color: white;
     font-size: 18px;
 }
 

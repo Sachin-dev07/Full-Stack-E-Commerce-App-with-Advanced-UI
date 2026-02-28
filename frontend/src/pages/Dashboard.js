@@ -47,6 +47,14 @@ function Dashboard() {
                         <p>Update your personal information and address.</p>
                         <Link to="/profile" className="btn btn-secondary">Manage Profile</Link>
                     </div>
+                    
+                    {/* Quick Action: Add Product */}
+                    <div className="card dashboard-card">
+                        <div className="card-icon">+</div>
+                        <h3>Add Proudct</h3>
+                        <p>Add a new Product.</p>
+                        <Link to='/ProductAddPage' className="btn btn-primary">Add</Link>
+                    </div>
 
                     {/* Quick Action: Logout */}
                     <div className="card dashboard-card">

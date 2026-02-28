@@ -4,12 +4,14 @@ import ProtectedRoute from './components/ProtectedRoute';
 import Home from './pages/Home';
 import Signup from './pages/Signup';
 import Login from './pages/Login';
+import ProductPage from './pages/ProductPage';
 import ForgotPassword from './pages/ForgotPassword';
 import Dashboard from './pages/Dashboard';
 import Profile from './pages/Profile';
 import Cart from './pages/Cart';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import ProductAddPage from './pages/ProductAddPage'
 import { ToastProvider } from './context/ToastContext';
 import './App.css';
 
@@ -19,6 +21,7 @@ import './App.css';
  * Wrapped in ToastProvider for global notifications
  */
 function App() {
+
     return (
         <ToastProvider>
             <Router>
@@ -57,6 +60,22 @@ function App() {
                                 element={
                                     <ProtectedRoute>
                                         <Cart />
+                                    </ProtectedRoute>
+                                }
+                            />
+                            <Route
+                                path="/ProductPage/:id"
+                                element={
+                                    <ProtectedRoute>
+                                        <ProductPage />
+                                    </ProtectedRoute>
+                                }
+                            />
+                            <Route
+                                path="/ProductAddPage"
+                                element={
+                                    <ProtectedRoute>
+                                        <ProductAddPage />
                                     </ProtectedRoute>
                                 }
                             />

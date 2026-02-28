@@ -1,0 +1,387 @@
+{
+"mockProduct": [
+    {
+    "id": 1,
+    "name": "Eco-Smart Pro Watch",
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&q=80&w=1000",
+    "category": "Watches",
+    "price": 199.99,
+    "description": "Sustainable smartwatch with advanced health tracking and premium design.",
+    "details": {
+        "description": "AMOLED display, 7-day battery life, heart rate & SpO2 monitoring.",
+        "specs": [
+        "Display: 1.4\" AMOLED",
+        "Battery: 300mAh",
+        "Water Resistance: 5ATM",
+        "Bluetooth 5.0",
+        "GPS Enabled"
+        ],
+        "reviews": "Excellent battery backup! (User: Alex)"
+    }
+    },
+    {
+    "id": 2,
+    "name": "Urban Noise Cancelling Headphones",
+    "image": "https://images.unsplash.com/photo-1518441902110-8d6e99c7b9e5?auto=format&fit=crop&q=80&w=1000",
+    "category": "Audio",
+    "price": 149.99,
+    "description": "Premium over-ear headphones with active noise cancellation.",
+    "details": {
+        "description": "Immersive sound experience with deep bass and long battery life.",
+        "specs": [
+        "Battery: 30 hours",
+        "Bluetooth 5.2",
+        "Fast Charging",
+        "Built-in Mic",
+        "Foldable Design"
+        ],
+        "reviews": "Crystal clear sound! (User: Maria)"
+    }
+    },
+    {
+    "id": 3,
+    "name": "Smart Fitness Band X",
+    "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd2a9?auto=format&fit=crop&q=80&w=1000",
+    "category": "Fitness",
+    "price": 59.99,
+    "description": "Lightweight fitness tracker with full health insights.",
+    "details": {
+        "description": "Tracks steps, calories, heart rate, and sleep patterns.",
+        "specs": [
+        "Battery: 10 days",
+        "Waterproof IP68",
+        "OLED Display",
+        "USB Charging",
+        "Multi-sport Modes"
+        ],
+        "reviews": "Best budget tracker! (User: John)"
+    }
+    },
+    {
+    "id": 4,
+    "name": "Ultra HD Action Camera",
+    "image": "https://images.unsplash.com/photo-1508896694512-1eade558679c?auto=format&fit=crop&q=80&w=1000",
+    "category": "Cameras",
+    "price": 249.99,
+    "description": "Capture adventures in stunning 4K resolution.",
+    "details": {
+        "description": "Rugged waterproof camera for extreme sports.",
+        "specs": [
+        "Resolution: 4K 60fps",
+        "Waterproof: 30m",
+        "WiFi Enabled",
+        "Touch Screen",
+        "Image Stabilization"
+        ],
+        "reviews": "Perfect for travel! (User: Sam)"
+    }
+    },
+    {
+    "id": 5,
+    "name": "Slim Wireless Charger Pad",
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&q=80&w=1000",
+    "category": "Accessories",
+    "price": 29.99,
+    "description": "Fast wireless charging with sleek design.",
+    "details": {
+        "description": "Compatible with all Qi-enabled devices.",
+        "specs": [
+        "Output: 15W",
+        "LED Indicator",
+        "Overheat Protection",
+        "Slim Design",
+        "USB-C Input"
+        ],
+        "reviews": "Very convenient! (User: Anna)"
+    }
+    },
+
+    {
+    "id": 6,
+    "name": "Gaming Mechanical Keyboard",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&q=80&w=1000",
+    "category": "Gaming",
+    "price": 89.99,
+    "description": "RGB backlit mechanical keyboard for gamers.",
+    "details": {
+        "description": "Durable switches with customizable lighting.",
+        "specs": [
+        "Switch Type: Blue",
+        "RGB Lighting",
+        "Anti-Ghosting",
+        "USB Wired",
+        "Aluminum Frame"
+        ],
+        "reviews": "Amazing typing feel! (User: Chris)"
+    }
+    },
+    {
+    "id": 7,
+    "name": "Ergo Wireless Mouse",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&q=80&w=1000",
+    "category": "Accessories",
+    "price": 39.99,
+    "description": "Ergonomic mouse for long working hours.",
+    "details": {
+        "description": "Comfort grip with adjustable DPI.",
+        "specs": [
+        "DPI: 1600",
+        "Battery: 6 months",
+        "2.4GHz Wireless",
+        "Silent Clicks",
+        "USB Receiver"
+        ],
+        "reviews": "Very comfortable! (User: David)"
+    }
+    },
+    {
+    "id": 8,
+    "name": "Portable Bluetooth Speaker",
+    "image": "https://images.unsplash.com/photo-1507878866276-a947ef722fee?auto=format&fit=crop&q=80&w=1000",
+    "category": "Audio",
+    "price": 79.99,
+    "description": "Compact speaker with powerful bass.",
+    "details": {
+        "description": "Water-resistant design with 12-hour battery life.",
+        "specs": [
+        "Battery: 12 hours",
+        "Bluetooth 5.0",
+        "IPX7 Waterproof",
+        "USB-C Charging",
+        "Built-in Mic"
+        ],
+        "reviews": "Great sound quality! (User: Lily)"
+    }
+    },
+    {
+    "id": 9,
+    "name": "Smart Home LED Bulb",
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1000",
+    "category": "Home",
+    "price": 19.99,
+    "description": "WiFi-enabled color changing LED bulb.",
+    "details": {
+        "description": "Control brightness and color via app.",
+        "specs": [
+        "16M Colors",
+        "WiFi Enabled",
+        "Energy Efficient",
+        "Voice Control",
+        "E27 Base"
+        ],
+        "reviews": "Easy to setup! (User: Mark)"
+    }
+    },
+    {
+    "id": 10,
+    "name": "Professional DSLR Camera",
+    "image": "https://images.unsplash.com/photo-1519183071298-a2962eadc1c9?auto=format&fit=crop&q=80&w=1000",
+    "category": "Cameras",
+    "price": 899.99,
+    "description": "High-resolution DSLR for professional photography.",
+    "details": {
+        "description": "Capture stunning images with precision.",
+        "specs": [
+        "24.2MP Sensor",
+        "4K Video",
+        "WiFi & NFC",
+        "3\" LCD",
+        "Interchangeable Lens"
+        ],
+        "reviews": "Professional quality! (User: Emma)"
+    }
+    },
+
+    {
+    "id": 11,
+    "name": "4K Smart TV 55\"",
+    "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&q=80&w=1000",
+    "category": "Electronics",
+    "price": 699.99,
+    "description": "Ultra HD Smart TV with HDR support.",
+    "details": {
+        "description": "Stream your favorite shows with vibrant clarity.",
+        "specs": [
+        "Resolution: 3840x2160",
+        "HDR10",
+        "Smart OS",
+        "3 HDMI Ports",
+        "Dolby Audio"
+        ],
+        "reviews": "Amazing picture clarity! (User: Ryan)"
+    }
+    },
+    {
+    "id": 12,
+    "name": "Laptop Pro 14\"",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&q=80&w=1000",
+    "category": "Computers",
+    "price": 1099.99,
+    "description": "Lightweight performance laptop for professionals.",
+    "details": {
+        "description": "Powerful processor with long battery life.",
+        "specs": [
+        "Intel i7",
+        "16GB RAM",
+        "512GB SSD",
+        "14\" FHD Display",
+        "Backlit Keyboard"
+        ],
+        "reviews": "Super fast and sleek! (User: Kevin)"
+    }
+    },
+    {
+    "id": 13,
+    "name": "Tablet Plus 10\"",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&q=80&w=1000",
+    "category": "Electronics",
+    "price": 399.99,
+    "description": "Portable tablet for work and entertainment.",
+    "details": {
+        "description": "High-resolution display with smooth performance.",
+        "specs": [
+        "10\" Display",
+        "8GB RAM",
+        "128GB Storage",
+        "WiFi + LTE",
+        "6000mAh Battery"
+        ],
+        "reviews": "Perfect for travel! (User: Olivia)"
+    }
+    },
+    {
+    "id": 14,
+    "name": "Smart Thermostat",
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1000",
+    "category": "Home",
+    "price": 129.99,
+    "description": "Energy-saving smart thermostat.",
+    "details": {
+        "description": "Control temperature remotely via app.",
+        "specs": [
+        "WiFi Enabled",
+        "Energy Reports",
+        "Voice Control",
+        "Auto Scheduling",
+        "Touch Display"
+        ],
+        "reviews": "Saves electricity! (User: Tom)"
+    }
+    },
+    {
+    "id": 15,
+    "name": "Wireless Earbuds Pro",
+    "image": "https://images.unsplash.com/photo-1585386959984-a41552231658?auto=format&fit=crop&q=80&w=1000",
+    "category": "Audio",
+    "price": 119.99,
+    "description": "True wireless earbuds with active noise cancellation.",
+    "details": {
+        "description": "Compact design with immersive sound.",
+        "specs": [
+        "Battery: 24 hours with case",
+        "Bluetooth 5.2",
+        "ANC",
+        "Touch Controls",
+        "Water Resistant"
+        ],
+        "reviews": "Very comfortable fit! (User: Sophia)"
+    }
+    },
+
+    {
+    "id": 16,
+    "name": "Gaming Console X",
+    "image": "https://images.unsplash.com/photo-1606813909353-3aa7a2b6a8b4?auto=format&fit=crop&q=80&w=1000",
+    "category": "Gaming",
+    "price": 499.99,
+    "description": "Next-gen gaming console with 4K support.",
+    "details": {
+        "description": "Experience ultra-fast load times and immersive gameplay.",
+        "specs": [
+        "4K Gaming",
+        "1TB Storage",
+        "Ray Tracing",
+        "WiFi 6",
+        "HDR Support"
+        ],
+        "reviews": "Best gaming experience! (User: Ethan)"
+    }
+    },
+    {
+    "id": 17,
+    "name": "Smart Doorbell Camera",
+    "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&q=80&w=1000",
+    "category": "Home",
+    "price": 149.99,
+    "description": "HD video doorbell with motion alerts.",
+    "details": {
+        "description": "Monitor your home from anywhere.",
+        "specs": [
+        "1080p Video",
+        "Night Vision",
+        "Two-way Audio",
+        "Motion Detection",
+        "Cloud Storage"
+        ],
+        "reviews": "Very secure and reliable! (User: Mia)"
+    }
+    },
+    {
+    "id": 18,
+    "name": "Electric Standing Desk",
+    "image": "https://images.unsplash.com/photo-1581093588401-22d9d2cba2c5?auto=format&fit=crop&q=80&w=1000",
+    "category": "Furniture",
+    "price": 599.99,
+    "description": "Adjustable height desk for ergonomic workspace.",
+    "details": {
+        "description": "Smooth electric height adjustment.",
+        "specs": [
+        "Height Range: 70-120cm",
+        "Memory Controller",
+        "Steel Frame",
+        "Cable Management",
+        "120kg Capacity"
+        ],
+        "reviews": "Improved my posture! (User: Daniel)"
+    }
+    },
+    {
+    "id": 19,
+    "name": "Air Purifier Max",
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1000",
+    "category": "Home",
+    "price": 229.99,
+    "description": "High-efficiency air purifier for clean air.",
+    "details": {
+        "description": "Removes 99.97% of airborne particles.",
+        "specs": [
+        "HEPA Filter",
+        "Coverage: 500 sq ft",
+        "Silent Mode",
+        "Air Quality Sensor",
+        "Auto Mode"
+        ],
+        "reviews": "Noticeably cleaner air! (User: Grace)"
+    }
+    },
+    {
+    "id": 20,
+    "name": "Smartphone Ultra 5G",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=1000",
+    "category": "Mobiles",
+    "price": 999.99,
+    "description": "Flagship smartphone with 5G connectivity.",
+    "details": {
+        "description": "Powerful processor with stunning camera system.",
+        "specs": [
+        "6.7\" OLED Display",
+        "12GB RAM",
+        "256GB Storage",
+        "Triple Camera",
+        "5000mAh Battery"
+        ],
+        "reviews": "Excellent performance! (User: Noah)"
+    }
+    }
+]
+}
