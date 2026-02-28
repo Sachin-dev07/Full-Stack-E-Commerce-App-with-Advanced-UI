@@ -119,6 +119,12 @@
     color: var(--primary);
 }
 
+.carbon-footprint, .carbon-footPrintTag{
+    color: white;
+    background-color: #10d84f;
+    border-radius: 15px;
+    padding: 5px 10px;
+}
 .product-description {
     color: var(--text-muted);
     line-height: 1.6;

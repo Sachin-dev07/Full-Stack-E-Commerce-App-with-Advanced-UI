@@ -21,6 +21,7 @@ function Cart() {
         setError('');
         try {
             const data = await getCart();
+            console.log("cart data:"+ data);
             setCart(data);
         } catch (err) {
             setError('Failed to load cart');

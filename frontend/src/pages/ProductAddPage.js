@@ -1,58 +1,66 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import './ProductAddPage.css';
+import { useToast } from '../context/ToastContext';
+import { useNavigate } from 'react-router-dom';
+import generateFootPrintTag from '../services/carbonFootPrint';
 
 const ProductAddPage = () => {
-    // {
-    // "id": 1,
-    // "name": "Eco-Smart Pro Watch",
-    // "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&q=80&w=1000",
-    // "category": "Watches",
-    // "price": 199.99,
-    // "description": "Sustainable smartwatch with advanced health tracking and premium design.",
-    // "details": {
-    //     "description": "AMOLED display, 7-day battery life, heart rate & SpO2 monitoring.",
-    //     "specs": [
-    //     "Display: 1.4\" AMOLED",
-    //     "Battery: 300mAh",
-    //     "Water Resistance: 5ATM",
-    //     "Bluetooth 5.0",
-    //     "GPS Enabled"
-    //     ],
-    //     "reviews": "Excellent battery backup! (User: Alex)"
-    // }
-    // },
+
+    const [image, setImage] = useState();
     const [name, setName] = useState();
     const [category, setcategory] = useState();
     const [price, setprice] = useState();
+    const [carbonFootprint, setCarbonFootprint] = useState('');
+    const [footPrintTag, setFootPrintTag] = useState('');
     const [description, setdescription] = useState();
     const [ddescription, setddescription] = useState();
     const [dspecs, setdspecs] = useState([]);
+
+    const { showToast } = useToast();
+    const navigate = useNavigate();
 
     const submitForm = async(e) => {
         e.preventDefault();
         const newProduct = {
             name,
+            image,
             category,
             price,
+            carbonFootprint,
+            footPrintTag,
             description,
             details: {
                 description: ddescription,
                 specs: dspecs,
             }
         }
-        const data = await fetch('/mockProduct',{
+        const data = await fetch('http://localhost:5000/mockProduct',{
             method: 'POST',
             headers: {
                 'Content-Type' : 'application/json'
             },
             body: JSON.stringify(newProduct)
         })
+        showToast('New Product created','success');
+        return navigate('/')
     }
+
+    useEffect(() => {
+        const tag = generateFootPrintTag(carbonFootprint);
+        setFootPrintTag(tag);
+    }, [carbonFootprint]);
 
     return (
         <>
         <div className="add-product-container">
-            <form className='add-product-form'>
+            <h2>Create New Product</h2>
+            
+            <form className='add-product-form' onSubmit={submitForm}>
+                <input type='text' name='image' placeholder='Enter image url'
+                required
+                value={image}
+                onChange={e => setImage(e.target.value)}
+                />
                 <label htmlFor='name'>Name: </label>
                 <input type='text' name='name'
                 required
@@ -70,6 +78,14 @@ const ProductAddPage = () => {
                 required
                 value={price}
                 onChange={e => setprice(e.target.value)} />
+                <label>Carbon Footprint (kg CO₂):</label>
+                <input
+                type="number"
+                step="0.1"
+                value={carbonFootprint}
+                onChange={(e) => setCarbonFootprint(e.target.value)}
+                required
+                />
                 <label htmlFor='description'>Description: </label>
                 <textarea type='text' name='description'
                 required

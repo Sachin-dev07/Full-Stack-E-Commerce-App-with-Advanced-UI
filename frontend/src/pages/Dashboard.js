@@ -51,7 +51,7 @@ function Dashboard() {
                     {/* Quick Action: Add Product */}
                     <div className="card dashboard-card">
                         <div className="card-icon">+</div>
-                        <h3>Add Proudct</h3>
+                        <h3>Add Product</h3>
                         <p>Add a new Product.</p>
                         <Link to='/ProductAddPage' className="btn btn-primary">Add</Link>
                     </div>

@@ -28,10 +28,11 @@ function ProductCard({ product }) {
             <div className="product-img-container">
                     <img src={product.image} alt={product.name} width='200px'/>
             </div>
-
             <div className='product-info'>
                 <span className="product-category">{product.category}</span>
                 <a href={`http://localhost:3000/ProductPage/${product.id}`}><p className={`product-stock ${product.stock < 10 ? 'low-stock' : ''}`}>{product.name}|{product.description}|${product.price}|{product.stock > 0 ? `${product.stock} in stock` : 'Out of stock'}</p></a>
+                <hr/>
+                <span className="carbon-footPrintTag">{product.footPrintTag}</span>
             </div>
 
             <div className='add-button'>

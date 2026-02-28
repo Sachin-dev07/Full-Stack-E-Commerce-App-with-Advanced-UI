@@ -11,7 +11,8 @@ import Profile from './pages/Profile';
 import Cart from './pages/Cart';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import ProductAddPage from './pages/ProductAddPage'
+import ProductEditPage from './pages/ProductEditPage';
+import ProductAddPage from './pages/ProductAddPage';
 import { ToastProvider } from './context/ToastContext';
 import './App.css';
 
@@ -76,6 +77,14 @@ function App() {
                                 element={
                                     <ProtectedRoute>
                                         <ProductAddPage />
+                                    </ProtectedRoute>
+                                }
+                            />
+                            <Route
+                                path="/ProductEditPage/:id"
+                                element={
+                                    <ProtectedRoute>
+                                        <ProductEditPage />
                                     </ProtectedRoute>
                                 }
                             />
