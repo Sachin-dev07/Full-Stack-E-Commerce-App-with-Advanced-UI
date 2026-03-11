@@ -25,9 +25,9 @@ function Home() {
     // Derived categories from available products
     const categories = ['All', ...new Set(products.map(p => p.category))].filter(Boolean);
 
-    useEffect(() => {
-        loadProducts();
-    }, []);
+    // useEffect(() => {
+    //     loadProducts();
+    // }, []);
 
     // Filter and Sort Effect
     useEffect(() => {
@@ -58,19 +58,37 @@ function Home() {
     }, [products, activeCategory, sortBy]);
 
     const loadProducts = async () => {
+        //Spring boot backend
+        // setLoading(true);
+        // try {
+        //     const data = await getAllProducts();
+        //     setProducts(data);
+        //     setFilteredProducts(data);
+        // } catch (err) {
+        //     setError('Failed to load products');
+        //     showToast('Failed to load products', 'error');
+        // } finally {
+        //     setLoading(false);
+        // }
+
         setLoading(true);
         try {
-            const data = await getAllProducts();
-            setProducts(data);
-            setFilteredProducts(data);
+            const data = await fetch(`http://localhost:5000/mockProduct`);
+            const res = await data.json();
+            setProducts(res);
         } catch (err) {
             setError('Failed to load products');
             showToast('Failed to load products', 'error');
-        } finally {
+        }finally{
             setLoading(false);
         }
+        
     };
 
+    useEffect(() => {
+        loadProducts();
+    }, []);
+    
     const handleSearch = async (e) => {
         e.preventDefault();
         setLoading(true);
@@ -104,7 +122,7 @@ function Home() {
                             Shop Now
                         </a>
                     </div>
-                </div>
+            </div>
 
                 {/* Search & Filter Section */}
                 <div id="products-section" className="search-section">
@@ -176,4 +194,4 @@ function Home() {
     );
 }
 
-export default Home;
+export default (Home);

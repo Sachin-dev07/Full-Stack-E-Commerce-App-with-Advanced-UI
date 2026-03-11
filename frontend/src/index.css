@@ -63,6 +63,7 @@ code {
 .btn-primary {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
+  text-decoration: none;
 }
 
 .btn-primary:hover {
@@ -73,6 +74,7 @@ code {
 .btn-secondary {
   background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
   color: white;
+  text-decoration: none;
 }
 
 .btn-secondary:hover {

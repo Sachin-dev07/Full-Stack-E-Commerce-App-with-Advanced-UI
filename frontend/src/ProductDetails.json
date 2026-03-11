@@ -1,0 +1,150 @@
+{
+  "mockProduct": [
+    {
+      "id": "1",
+      "name": "Eco-Smart Pro Watch",
+      "image": "https://imgs.search.brave.com/N7zBYHIu5XdLYo-b9Tq01EPpUKKvTvCVixKXIFoa7wo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYXhj/b20ucGwvbWVkaWEv/MjAyMy8wNi84NDk3/LXRoaWNrYm94X2Rl/ZmF1bHQtU21hcnR3/YXRjaC1GVzU2LUNh/cmJvbi1Qcm8tQ3ph/cm55LmpwZw",
+      "category": "Watches",
+      "price": "187.99",
+      "carbonFootprint": "36",
+      "footPrintTag": "Moderate Emission",
+      "description": "Sustainable smartwatch with advanced health tracking and premium design.",
+      "details": {
+        "description": "AMOLED display, 7-day battery life, heart rate & SpO2 monitoring.",
+        "specs": [
+          "Display: 1.4\" AMOLED",
+          "Battery: 300mAh",
+          "Water Resistance: 5ATM",
+          "Bluetooth 5.0",
+          "GPS Enabled"
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "name": "Urban Noise Cancelling Headphones",
+      "image": "https://imgs.search.brave.com/HbwnXaVU4rX9_2HgxeLec9n0nijo2W6vcOhhu0f8pho/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTFKWTU2NmptaEwu/anBn",
+      "category": "Audio",
+      "price": "159.99",
+      "description": "Premium over-ear headphones with active noise cancellation.",
+      "details": {
+        "description": "Immersive sound experience with deep bass and long battery life.",
+        "specs": [
+          "Battery: 30 hours",
+          "Bluetooth 5.2",
+          "Fast Charging",
+          "Built-in Mic",
+          "Foldable Design"
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "name": "Slim Wireless Charger Pad",
+      "image": "https://imgs.search.brave.com/P_AI3l7q8UTJqJtMwidFSZ--cLvhI11D_Fd_HWDffRU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMubW9iaWxlZnVu/LmNvLnVrL2dyYXBo/aWNzLzQ1MHBpeGVs/cC83NTg1Ni5qcGc",
+      "category": "Accessories",
+      "price": 29.99,
+      "description": "Fast wireless charging with sleek design.",
+      "details": {
+        "description": "Compatible with all Qi-enabled devices.",
+        "specs": [
+          "Output: 15W",
+          "LED Indicator",
+          "Overheat Protection",
+          "Slim Design",
+          "USB-C Input"
+        ]
+      }
+    },
+    {
+      "id": "6",
+      "name": "Gaming Mechanical Keyboard",
+      "image": "https://imgs.search.brave.com/0JK0wITJBl8GTmKWBEwn3hplWGuWVUJLVQ5XUo1thBQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDEwemdCaElsM0wu/anBn",
+      "category": "Gaming",
+      "price": 89.99,
+      "description": "RGB backlit mechanical keyboard for gamers.",
+      "details": {
+        "description": "Durable switches with customizable lighting.",
+        "specs": [
+          "Switch Type: Blue",
+          "RGB Lighting",
+          "Anti-Ghosting",
+          "USB Wired",
+          "Aluminum Frame"
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "name": "Ergo Wireless Mouse",
+      "image": "https://imgs.search.brave.com/2c_Lt7xu9d3hugLT6e3IXhUqpnKam8xp-1gwtZFFYj8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzE3QlVGQUx0Z0wu/anBn",
+      "category": "Accessories",
+      "price": 39.99,
+      "description": "Ergonomic mouse for long working hours.",
+      "details": {
+        "description": "Comfort grip with adjustable DPI.",
+        "specs": [
+          "DPI: 1600",
+          "Battery: 6 months",
+          "2.4GHz Wireless",
+          "Silent Clicks",
+          "USB Receiver"
+        ]
+      }
+    },
+    {
+      "id": "8",
+      "name": "Portable Bluetooth Speaker",
+      "image": "https://imgs.search.brave.com/LWNPD6oZKfnWAKAcfDJg_XwFdO17E65J58hc5dfuwYw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtZXUuc3NsLWlt/YWdlcy1hbWF6b24u/Y29tL2ltYWdlcy9J/Lzgxc1ctaWcrd2FM/Ll9BQ19VTDMwMF9T/UjMwMCwyMDBfLmpw/Zw",
+      "category": "Audio",
+      "price": 79.99,
+      "description": "Compact speaker with powerful bass.",
+      "details": {
+        "description": "Water-resistant design with 12-hour battery life.",
+        "specs": [
+          "Battery: 12 hours",
+          "Bluetooth 5.0",
+          "IPX7 Waterproof",
+          "USB-C Charging",
+          "Built-in Mic"
+        ]
+      }
+    },
+    {
+      "id": "9",
+      "name": "Smart Home LED Bulb",
+      "image": "https://imgs.search.brave.com/9zSK6cjo79OR7PEVDsqM_QDFYci2vpqzsoySZTDEJdQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ydWtt/aW5pbTIuZmxpeGNh/cnQuY29tL2ltYWdl/LzYxMi82MTIva3dm/YWo2ODAvc21hcnQt/bGlnaHRpbmcvei83/L2gvNS1sZWQtd2ly/ZWxlc3MtbGlnaHQt/YnVsYi1zcGVha2Vy/LXNtYXJ0LW11c2lj/LWJ1bGItbGVkLWVu/ZXRseS1vcmlnaW5h/bC1pbWFnOTNteTl5/eGR3YTd6LmpwZWc_/cT03MA",
+      "category": "Home",
+      "price": 19.99,
+      "description": "WiFi-enabled color changing LED bulb.",
+      "details": {
+        "description": "Control brightness and color via app.",
+        "specs": [
+          "16M Colors",
+          "WiFi Enabled",
+          "Energy Efficient",
+          "Voice Control",
+          "E27 Base"
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "name": "Professional DSLR Camera",
+      "image": "https://imgs.search.brave.com/wT6EVmM-eJkrSaf3R6NFoTwNRZBMNqSV3g_56FzQa9Y/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvOTEw/MzczODc2L3Bob3Rv/L3Byb2Zlc3Npb25h/bC1kc2xyLWNhbWVy/YS5qcGc_cz02MTJ4/NjEyJnc9MCZrPTIw/JmM9QXg5UlpTNnps/V0hRY3pyYlhlRXlt/dVBHTU13ZTd4SXJp/OS1CZjhyS3Bqaz0",
+      "category": "Cameras",
+      "price": 899.99,
+      "description": "High-resolution DSLR for professional photography.",
+      "details": {
+        "description": "Capture stunning images with precision.",
+        "specs": [
+          "24.2MP Sensor",
+          "4K Video",
+          "WiFi & NFC",
+          "3\" LCD",
+          "Interchangeable Lens"
+        ]
+      }
+    }
+  ]
+}
